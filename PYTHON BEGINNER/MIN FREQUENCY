@@ -1,0 +1,11 @@
+l=input("enter a string")
+d={}
+for i in range(len(l)):
+     d[l[i]]=l.count(l[i])
+s=l[0]
+c=d[s]
+for i in d.items():
+     if i[1]<c:
+         c=i[1]
+         s=i[0]
+print(s)

@@ -1,0 +1,18 @@
+def sortl(s):
+     for j in range(len(s)):
+          swapped=False
+          for i in range(len(s)-1-j):
+               if s[i][1]<(s[i+1])[1]:
+                    s[i],s[i+1]=s[i+1],s[i]
+                    swapped=True
+          if not swapped:
+                    break
+     return s
+x= [
+    ("A", 85),
+    ("B", 70),
+    ("C", 95),
+    ("D", 60),
+    ("E", 90)
+]
+print(sortl(x))

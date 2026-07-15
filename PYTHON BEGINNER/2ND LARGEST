@@ -1,0 +1,17 @@
+a=[] 
+n=int(input("ENTER NO. OF ELEMENTS"))
+for i in range(n):
+     s=int(input("ENTER"))
+     a.append(s)
+print(a)
+m=a[0]
+s=a[1]
+if s>m:
+     m,s=s,m
+for i in range(2,n):
+     if m < a[i]:
+          s=m
+          m=a[i]
+     elif s<a[i] and m!=a[i]:
+          s=a[i]
+print(s)

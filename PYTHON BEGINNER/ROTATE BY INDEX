@@ -1,0 +1,19 @@
+a=[] 
+n=int(input("ENTER NO. OF ELEMENTS"))
+for i in range(n):
+     s=int(input("ENTER"))
+     a.append(s)
+print(a)
+b=[]
+m=int(input("ENTER INDEX"))
+s=m+1
+ind=s
+if s<=n:
+     while s<n:
+          b.append(a[s])
+          s+=1
+     b += a[0:ind-1]
+     b.append(a[ind-1])
+else:
+     print("INVALID INDEX")
+print(b)

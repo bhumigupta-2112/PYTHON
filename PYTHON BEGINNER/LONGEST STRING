@@ -1,0 +1,11 @@
+a=input("enter a sentence: ")
+l=a.split(" ")
+b=len(l[0])
+p=l[0]
+for i in range(len(l)):
+     if l[i].isalpha():
+          if b<len(l[i]):
+               b=len(l[i])
+               p=l[i]
+print(p)
+          

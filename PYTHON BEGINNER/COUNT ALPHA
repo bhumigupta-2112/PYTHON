@@ -1,0 +1,5 @@
+a=input("ENTER A STRING")
+d={}
+for i in range(len(a)):
+     d[a[i]]=a.count(a[i])
+print(d)

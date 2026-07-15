@@ -1,0 +1,6 @@
+a=input("enter string")
+c=0
+for i in range(len(a)):
+     if a[i].lower() in ['a','e','i','o','o','u']:
+          c+=1
+print("NO. OF VOWELS FOR \"",a,"\" are:",c)

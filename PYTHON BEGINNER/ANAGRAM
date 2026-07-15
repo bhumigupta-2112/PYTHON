@@ -1,0 +1,9 @@
+
+a=input("enter string 1 ")
+b=input("enter string 2 ")
+a.lower()
+b.lower()
+if len(a)==len(b):
+     if sorted(a)==sorted(b):
+         print("anagram")
+

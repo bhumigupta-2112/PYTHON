@@ -1,0 +1,15 @@
+#LIST IS SORTED AND THEN DUPLICATES ARE REMOVED
+a=[] 
+n=int(input("ENTER NO. OF ELEMENTS"))
+for i in range(n):
+     s=int(input("ENTER"))
+     a.append(s)
+print(a)
+i=0
+while i<len(a)-1:
+     if a[i]== a[i+1]:
+          a.pop(i+1)
+     else:
+          i+=1
+
+print(a)

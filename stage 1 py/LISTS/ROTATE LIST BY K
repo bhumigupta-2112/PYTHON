@@ -1,0 +1,33 @@
+#rotate list
+def rotatel(l,s):
+     b=[]
+     ind=s
+     n=len(l)
+     if n>0:
+          if s<n and s>0:
+               while s<n:
+                    b.append(l[s])
+                    s+=1
+               b+=l[0:ind]
+          elif s==0:
+               return(l)
+          elif s>=n:
+               s%=n
+               return rotatel(l,s)
+          else:
+               return ("INVALID INDEX")
+          return b
+     elif n==0:
+          return []
+     else:
+          return ("INVALID LIST")
+a=[] 
+n=int(input("ENTER NO. OF ELEMENTS "))
+for i in range(n):
+     x=int(input("ENTER "))
+     a.append(x)
+k=int(input("ENTER ROTATION NUMBER: "))
+print("***ORIGINAL LIST***")
+print(a)
+print("***ROTATED LIST***")
+print(rotatel(a,k))
