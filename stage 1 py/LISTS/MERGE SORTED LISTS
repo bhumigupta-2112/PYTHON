@@ -1,0 +1,27 @@
+def mergel(x,y):
+     c=len(x)
+     d=len(y)
+     l=[]
+     i=0
+     j=0
+     while i<c and j<d:
+          if x[i]<y[j]:
+               l.append(x[i])
+               i+=1
+          elif x[i]>y[j]:
+               l.append(y[j])
+               j+=1
+          else:
+               l.append(x[i])
+               l.append(y[j])
+               i+=1
+               j+=1
+     if i<c:
+          l += (x[i:])
+     if j<d:
+          l +=y[j:]
+          
+     return l
+a=[1,12,23,34,45,56]                      
+b=[11,22,33,44,55]
+print(mergel(a,b))

@@ -1,0 +1,23 @@
+
+def entrana():
+     n=int(input("ENTER NO. OF STRINGS U WANT TO GROUP"))
+     l=[]
+     for i in range(n):
+          a=input("enter string")
+          b=a.lower()
+          l.append(b)
+     return l
+def groupana(p):
+     d={}
+     
+     for j in p:
+          x=sorted(j)
+          s="".join(x)
+          if s not in d:
+               d[s]=[j]
+          else:
+               d[s].append(j)
+     return list(d.values())
+ki=entrana()
+
+print(groupana(ki))                       

@@ -6,4 +6,5 @@ b.lower()
 if len(a)==len(b):
      if sorted(a)==sorted(b):
          print("anagram")
+print("".join(sorted(a)))
 
