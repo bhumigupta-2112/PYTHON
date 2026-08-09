@@ -1,0 +1,20 @@
+def findc(s):
+     d={}
+     if s!="":
+          for i in s:
+               if i in d:
+                    d[i]+=1
+               else:
+                    d[i]=1
+          k="NO NON REPEATING CHARACTER"
+          for j in d.items():
+               if j[1]==1:
+                    a=s.find(j[0])
+                    k=("***[CHARACTER,index]*** \n   "+ "\t"+ str(j[0]) +"," + str(a) )
+                    break
+     else:
+          k="EMPTY STRING"
+     return (k)
+x=input("Enter a string: ")
+print(findc(x))
+

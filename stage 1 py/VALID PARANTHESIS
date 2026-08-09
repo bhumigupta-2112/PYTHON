@@ -1,0 +1,29 @@
+def leng(x):
+     if len(x)==0:
+          return(True)
+     else:
+          return False
+
+def valiid(s):
+     stack=[]
+     d={"]":"[","}":"{",")":"("}
+     for i in s:
+          if i in ["(","[","{"]:
+               stack.append(i)
+          elif i in [")","}","]"]:
+               if leng(stack):
+                    return "invalid"
+               else:
+                    if stack[-1]==d[i]:
+                         stack.pop()
+                    else:
+                         return "invalid"                     
+          else:
+               return "invalid"
+     if leng(stack):
+          return "valid"
+     else:
+          return "invalid"
+
+a="([{})"
+print(valiid(a))

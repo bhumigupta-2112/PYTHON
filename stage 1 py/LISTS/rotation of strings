@@ -1,0 +1,17 @@
+def checkr(x,y):
+     s=x.lower()
+     r=y.lower()
+     ch=False
+     if len(s)==len(r):
+          if (x==y==""):
+              ch="Empty"
+          else:
+               w=s+s
+               if r in w:
+                    ch=True           
+     else:
+          ch="Different length strings"
+     return ch
+a=input("s1")
+b=input('s2')
+print(checkr(a,b))
